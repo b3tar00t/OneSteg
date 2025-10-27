@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="onesteg.png" alt="OneSteg Logo" width="180"/>
+  <img src="onesteg.png" alt="OneSteg Logo" width="250"/>
 </p>
 
 # 🥚 OneSteg — Advanced Steganography Detection Toolkit (Beta)
@@ -191,4 +191,5 @@ MIT License © 2025 b3tar00t
 ## 🙏 Acknowledgements
 
 Inspired by `stegseek`, `zsteg`, and `binwalk` — designed to centralize common steg detection techniques with a modern, modular pipeline and friendly CLI.
+
 
