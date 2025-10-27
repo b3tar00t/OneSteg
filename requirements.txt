@@ -1,0 +1,9 @@
+
+typer[all]>=0.9.0
+rich>=13.5.0
+numpy>=1.25.0
+Pillow>=10.0.0
+
+# Notes:
+# This requirements file mirrors the runtime dependencies defined in pyproject.toml.
+# Development-only dependencies are listed in requirements-dev.txt.
