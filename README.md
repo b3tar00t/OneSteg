@@ -2,7 +2,6 @@
   <img src="onesteg.png" alt="OneSteg Logo" width="180"/>
 </p>
 
-````markdown
 # 🥚 OneSteg — Advanced Steganography Detection Toolkit (Beta)
 
 [![Release](https://img.shields.io/badge/release-0.9.0--beta-orange.svg)](#)
@@ -192,3 +191,4 @@ MIT License © 2025 b3tar00t
 ## 🙏 Acknowledgements
 
 Inspired by `stegseek`, `zsteg`, and `binwalk` — designed to centralize common steg detection techniques with a modern, modular pipeline and friendly CLI.
+
